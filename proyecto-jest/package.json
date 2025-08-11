@@ -1,0 +1,16 @@
+{
+  "name": "proyecto-jest",
+  "version": "1.0.0",
+  "description": "Proyecto de prueba para Jest",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.0.5",
+    "jest-environment-jsdom": "^30.0.5",
+    "jsdom": "^24.0.0"
+  }
+}
